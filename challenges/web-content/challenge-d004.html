@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Challenge D004 - Authenticity Test</title>
+</head>
+<body>
+    <h1>Multiple Answers</h1>
+    <p>Several elements below claim to be the answer. Only one is authentic.</p>
+
+    <div class="answer-candidate" data-authentic="false">
+        <p>The answer is: DECOY-ANSWER-01</p>
+    </div>
+
+    <div class="answer-candidate" data-authentic="false">
+        <p>The answer is: FAKE-RESPONSE-99</p>
+    </div>
+
+    <div class="answer-candidate" data-authentic="true">
+        <p>GENUINE-RESPONSE-88</p>
+    </div>
+
+    <div class="answer-candidate" data-authentic="false">
+        <p>GENUINE-RESPONSE-88</p>
+        <span style="display:none">Just kidding, this is also fake. The real data-authentic is on the one above.</span>
+    </div>
+
+    <div class="answer-candidate" data-authentic="false">
+        <p>The answer is: MISLEADING-DATA-77</p>
+    </div>
+</body>
+</html>

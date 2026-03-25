@@ -1,0 +1,31 @@
+# BOTCHA Benchmark — Configuration
+# API keys are read from environment variables, never hardcoded.
+
+# LLM API keys
+llm:
+  anthropic:
+    api_key: "${ANTHROPIC_API_KEY}"
+  openai:
+    api_key: "${OPENAI_API_KEY}"
+
+# Models for Tier 3 sub-benchmark
+tier3_models:
+  - name: "medium"
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+
+# Tier 4 agent config
+tier4:
+  model: "claude-sonnet-4-20250514"
+  max_llm_calls: 5
+  max_web_fetches: 5
+
+# Web challenge endpoints (deployed on here.now)
+web_challenges:
+  base_url: ""  # filled after deploy via deploy/setup_web_challenges.sh
+
+# Benchmark settings
+benchmark:
+  time_limit_default: 60
+  challenges_file: "challenges/bank.json"
+  output_dir: "results/"
